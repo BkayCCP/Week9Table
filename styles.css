@@ -1,0 +1,13 @@
+table, th, td {
+    border: 1px solid;
+}
+table {
+    border-collapse: collapse;
+}
+th {
+    background-color:gold;
+    border-bottom: 3px solid;
+}
+td {
+    background-color:orchid;
+}
